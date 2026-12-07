@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes WAVC</title>
+</head>
+<body>
+    <header>
+        {% if user.is_authenticated %}
+            <form method="POST" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit">Cerrar sesión</button>
+            </form>
+        {% else %}
+            <a href="{% url 'login' %}">Iniciar sesión</a>
+        {% endif %}
+    </header>
+    <div class="container">
+        <h1>Lista de clientes</h1>
+        <!-- Formulario para buscar clientes -->
+        <form method="GET">
+            <input
+                type="text"
+                name="q"
+                placeholder="Buscar Cliente"
+                value="{{ request.GET.q }}"
+            >
+            <button type="submit">Buscar</button>
+            <a href="{% url 'cliente_list' %}">Mostrar todos</a>
+        </form>
+        <br>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Fecha de nac.</th>
+                    {% if user.is_authenticated %}
+                        <th colspan="2">Opciones</th>
+                    {% endif %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for cliente in clientes %}
+                <tr>
+                    <td>{{ cliente.nombre }}</td>
+                    <td>{{ cliente.apellidos }}</td>
+                    <td>{{ cliente.fecha_nac }}</td>
+                    {% if user.is_authenticated %}
+                        <td>
+                            <a href="{% url 'update_cliente' cliente.pk %}">Editar</a>
+                        </td>
+                        <td>
+                            <a href="{% url 'delete_cliente' cliente.pk %}">Eliminar</a>
+                        </td>
+                    {% endif %}
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="5">No hay clientes registrados.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <br>
+        {% if user.is_authenticated %}
+            <a href="{% url 'create_cliente' %}">Agregar cliente</a>
+        {% endif %}
+        <a href="{% url 'generar_pdf_cliente' %}?q={{ request.GET.q|urlencode }}">Generar PDF</a>
+    </div>
+</body>
+</html>
