@@ -9,6 +9,7 @@ from .models import Cliente
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import letter
 from datetime import datetime
+from django.contrib.auth import logout
 
 # Crear un cliente
 @login_required
