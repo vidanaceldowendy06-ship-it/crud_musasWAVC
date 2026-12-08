@@ -21,5 +21,5 @@ from clientes import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('clientes/', include('clientes.urls')),
-    path("",views.index, name="index"),
+    path("",views.Musas, name="index"),
 ]

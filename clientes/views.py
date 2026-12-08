@@ -121,5 +121,5 @@ def logout_views(request):
     logout(request)
     return redirect('login')
 
-def index(request):
-    return render(request, "clientes/Musas index.html")
+def Musas(request):
+    return render(request, "clientes/Musas Index.html")
