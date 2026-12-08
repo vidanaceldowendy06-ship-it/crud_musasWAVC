@@ -1,4 +1,3 @@
-
 """
 Django settings for crud_musasWAVC project.
 
