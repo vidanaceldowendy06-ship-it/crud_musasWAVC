@@ -115,3 +115,10 @@ def register(request):
     return render(request, 'registration/register.html', {
         'form': form
     })
+
+def logout_views(request):
+    logout(request)
+    return redirect('login')
+
+def index(request):
+    return render(request, "clientes/Musas index.html")

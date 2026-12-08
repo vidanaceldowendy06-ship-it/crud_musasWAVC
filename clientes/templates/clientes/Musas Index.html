@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MUSAS: Revista Editorial de Belleza, Moda y Estilo</title>
+
+    <!-- Archivo de estilos -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Biblioteca de iconos Boxicons -->
+    <link rel="stylesheet" href="boxicons.min.css">
+
+    <!-- Librería AOS: estilos para las animaciones -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+
+</head>
+
+<body>
+
+    <!-- Encabezado y menú de navegación -->
+    <header>
+
+        <a href="#" class="logo">MUSAS</a>
+
+        <!-- Opciones del menú -->
+        <div class="menu">
+
+            <a href="#">Inicio</a>
+
+            <a href="#">Moda</a>
+
+            <a href="#">Belleza</a>
+
+            <a href="#" class="contacto">Contacto</a>
+
+        </div>
+
+        <!-- Redes sociales e icono del menú -->
+        <div class="menu2">
+
+            <a href="#">
+                <i class="bx bxl-instagram-alt"></i>
+            </a>
+
+            <a href="#">
+                <i class="bx bxl-facebook-square"></i>
+            </a>
+
+            <!-- Icono para abrir y cerrar el menú -->
+            <div class="bx bx-menu" id="menu-icon"></div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Portada principal -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+        <h5 id="typed" data-aos="fade-down"></h5>
+            <h1 data-aos="fade-up">Tu espacio de inspiración</h1>
+
+            <p data-aos="fade-up" data-aos-delay="200">
+                Descubre las últimas tendencias en moda y belleza
+                <br>
+                Inspírate, descubre tu estilo y déjate sorprender
+            </p>
+
+            <a href="#" class="btn" data-aos="zoom-in" data-aos-delay="400">
+                Explora la revista
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Sección de contenido -->
+    <section class="Columnas">
+
+        <div class="col-content">
+
+            <div class="row" data-aos="zoom-in-up">
+
+                <div class="row-img">
+
+                    <img src="img/Tendencia.jpg"
+                        alt="Tendencias del Mes">
+
+                </div>
+
+                <h4>Tendencias del Mes</h4>
+
+            </div>
+
+
+            <div class="row" data-aos="zoom-in-up" data-aos-delay="200">
+
+                <div class="row-img">
+
+                    <img src="img/Leer.jpg"
+                        alt="Lo más leído">
+
+                </div>
+
+                <h4>Lo más leído</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Sección de aviso y revista -->
+    <section class="aviso">
+
+        <div class="aviso-img" data-aos="fade-right">
+
+            <img src="img/LeeREVIST.jpg"
+                alt="Lectoras">
+
+        </div>
+
+
+        <div class="aviso-text" data-aos="fade-left">
+
+            <h5>Edición de Colección</h5>
+
+            <h2>Descubre las Tendencias del Mes</h2>
+
+            <p>
+                Lo más leído, entrevistas exclusivas y estilo que inspira.
+                Todo en un solo lugar.
+            </p>
+
+            <a href="#" class="btn">Ver Revista Ahora</a>
+
+        </div>
+
+    </section>
+
+<!-- Sección de categorías destacadas de MUSAS -->
+<section class="categorias">
+
+    <h2 data-aos="fade-up">Descubre MUSAS</h2>
+
+    <p class="categorias-intro">
+        Explora nuestras categorías y encuentra inspiración
+        para tu estilo.
+    </p>
+
+    <!-- Contenedor principal del Swiper -->
+    <div class="swiper categorias">
+
+        <!-- Contenedor de las diapositivas -->
+        <div class="swiper-wrapper">
+            <!-- Primera diapositiva -->
+            <div class="swiper-slide">
+
+                <div class="categoria-img">
+                    <img src="img/Belleza.jpg" alt="Belleza">
+                </div>
+
+                <div class="categoria-content">
+                    <h3>Belleza</h3>
+                    <p>
+                        Descubre consejos de belleza,
+                        cuidado personal y maquillaje.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Segunda diapositiva -->
+            <div class="swiper-slide">
+
+                <div class="categoria-img">
+                    <img src="img/Tendencia.jpg" alt="Tendencias de moda">
+                </div>
+
+                <div class="categoria-content">
+                    <h3>Moda y tendencias</h3>
+                    <p>
+                        Conoce las tendencias del momento
+                        e inspírate para crear tu estilo.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Tercera diapositiva -->
+            <div class="swiper-slide">
+
+                <div class="categoria-img">
+                    <img src="img/Leer.jpg" alt="Lecturas de MUSAS">
+                </div>
+
+                <div class="categoria-content">
+                    <h3>Lo más leído</h3>
+                    <p>
+                        Encuentra artículos e ideas
+                        que te inspiren cada día.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Paginación -->
+        <div class="swiper-pagination"></div>
+
+        <!-- Flechas de navegación -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+    </div>
+
+</section>
+```
+    <!-- Librería Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Librería AOS: código JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Inicialización de las animaciones AOS -->
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+    <!-- Archivo JavaScript del proyecto MUSAS -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
