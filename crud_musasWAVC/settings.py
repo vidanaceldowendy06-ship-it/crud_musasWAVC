@@ -82,7 +82,9 @@ DATABASES = {
         default=os.environ.get(
             'DATABASE_URL',
             'postgresql://wendy:h7uVUgfK9EnZqsPYj92RLBfNtUrGO55I@dpg-dc9ejgs9v7es73eimc50-a.oregon-postgres.render.com/clientes_aemy'
-        )
+        ),
+        conn_max_age=600,
+        ssl_require=True,
     )
 }
 
@@ -130,7 +132,7 @@ if not DEBUG:
             "BACKEND": "django.core.files.storage.FileSystemStorage",
         },
         "staticfiles": {
-            "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+            "BACKEND": "whitenoise.storage.CompressedStaticFilesStorage",
         },
     }
 
@@ -145,3 +147,21 @@ EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
 LOGIN_URL = '/clientes/login/'
 
 LOGIN_REDIRECT_URL = '/clientes/'
+
+# Logging para ver errores 500 en Render
+
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'handlers': {
+        'console': {
+            'class': 'logging.StreamHandler',
+        },
+    },
+    'loggers': {
+        'django': {
+            'handlers': ['console'],
+            'level': 'ERROR',
+        },
+    },
+}
