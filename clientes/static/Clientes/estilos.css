@@ -1,0 +1,718 @@
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Fuentes */
+@font-face {
+    font-family: 'Lobster Two';
+    src: url('fonts/lobstertwo_bold.ttf');
+    font-style: normal;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Lobster Two';
+    src: url('fonts/lobstertwo_boldItalic.ttf');
+    font-style: italic;
+    font-weight: bold;
+}
+
+
+/* Encabezado */
+header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+
+    background: transparent;
+
+    padding: 30px 15px;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: 0.5s ease all;
+}
+
+
+/* Encabezado al desplazarse */
+header.sticky {
+    padding: 8px 15%;
+    backdrop-filter: blur(35px);
+}
+
+
+/* Logo */
+.logo {
+    color: #E91E63;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* Menú de navegación */
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+
+/* Enlaces del menú */
+.menu a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 20px;
+    margin: 15px 20px;
+}
+
+
+/* Efecto al pasar el cursor */
+.menu a:hover {
+    color: #E91E63;
+
+    border-bottom: 2px solid white;
+    border-top: 2px solid white;
+}
+
+
+/* Iconos de redes sociales y menú */
+.menu2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* Enlaces de redes sociales */
+.menu2 a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+
+/* Icono de las tres rayitas */
+#menu-icon {
+    font-size: 30px;
+    color: #d1d5db;
+
+    cursor: pointer;
+
+    display: none;
+
+    position: relative;
+    z-index: 1002;
+}
+
+
+/* Secciones generales */
+section {
+    padding: 70px 15% 60px;
+}
+
+
+/* Portada principal */
+.hero {
+    width: 100%;
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            to left,
+            rgba(248, 187, 217, 0.7),
+            rgba(249, 213, 229, 0.7),
+            rgba(232, 213, 233, 0.7)
+        ),
+        url('img/imagen_flores.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+/* Texto de la portada */
+.hero-text h1 {
+    font-family: 'Lobster Two', cursive;
+    font-style: italic;
+    font-weight: bold;
+
+    font-size: 6rem;
+}
+
+
+.hero-text p {
+    font-family: 'Lobster Two', cursive;
+    font-weight: 300;
+
+    font-size: 1.5rem;
+}
+
+
+.hero-text h5 {
+    font-family: 'Lobster Two', cursive;
+    font-weight: 300;
+
+    font-size: 18px;
+
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+
+/* Botones */
+.btn {
+    display: inline-block;
+
+    padding: 15px 40px;
+
+    background-color: #E91E63;
+    color: aliceblue;
+
+    border: 2px solid transparent;
+
+    font-size: 15px;
+
+    transition: 0.5s ease all;
+
+    text-decoration: none;
+}
+
+
+/* Efecto de los botones */
+.btn:hover {
+    background: transparent;
+    color: #E91E63;
+
+    border: 2px solid #F8BBD9;
+
+    transform: translateX(10px);
+}
+
+
+/* Contenido en columnas */
+.col-content {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(150, 1fr));
+
+    gap: 3rem;
+
+    align-items: center;
+    text-align: center;
+}
+
+
+/* Elementos de cada columna */
+.row {
+    min-width: 0;
+}
+
+
+/* Imágenes circulares */
+.row-img {
+    width: 230px;
+    height: 200px;
+
+    max-width: 100%;
+
+    overflow: hidden;
+
+    margin: 0 auto;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+}
+
+
+/* Imágenes dentro de las columnas */
+.row-img img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+
+/* Efecto de las imágenes */
+.row-img img:hover {
+    transform: scale(1.2);
+}
+
+
+/* Títulos del contenido */
+.col-content h4 {
+    font-size: 17px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+
+/* Efecto de los títulos */
+.col-content h4:hover {
+    color: #8929ad;
+}
+
+
+/* Sección de aviso */
+.aviso {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: center;
+
+    gap: 9rem;
+}
+
+
+/* Imagen del aviso */
+.aviso-img img {
+    width: 100%;
+    height: auto;
+
+    border-radius: 10px;
+
+    transition: transform 0.7s ease;
+}
+
+
+/* Efecto de la imagen del aviso */
+.aviso-img img:hover {
+    transform: scale(1.2);
+}
+
+.swiper {
+    width: 600px;
+    height: 300px;
+}
+
+/* Texto del aviso */
+.aviso-text h5 {
+    font-size: 22px;
+    font-weight: 600;
+
+    color: #8929ad;
+
+    text-transform: uppercase;
+    letter-spacing: 6px;
+
+    margin-bottom: 20px;
+}
+
+
+.aviso-text h2 {
+    font-weight: 800;
+
+    line-height: 1.2;
+    letter-spacing: 6px;
+
+    margin-bottom: 25px;
+}
+
+
+.aviso-text p {
+    font-size: 18px;
+
+    line-height: 30px;
+
+    color: #6b7280;
+
+    margin-bottom: 35px;
+}
+
+
+/* ===================================== */
+/* DISEÑO RESPONSIVO PARA PANTALLAS CHICAS */
+/* ===================================== */
+
+@media (max-width: 960px) {
+
+    /* Ajustes del encabezado */
+    header {
+        padding: 20px;
+    }
+
+
+    /* Encabezado cuando se desplaza la página */
+    header.sticky {
+        padding: 15px 20px;
+    }
+
+
+    /* Mostrar el icono de las tres rayitas */
+    #menu-icon {
+        display: block;
+    }
+
+
+    /* Ocultar el menú fuera de la pantalla */
+    .menu {
+        position: fixed;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: flex-start;
+        align-items: flex-start;
+
+        background: #3c0014;
+
+        width: 100%;
+        height: 100vh;
+
+        top: 0;
+        left: 100%;
+
+        padding: 100px 30px 40px;
+
+        gap: 10px;
+
+        overflow-y: auto;
+
+        z-index: 1001;
+
+        transition: 0.5s ease all;
+    }
+
+
+    /* Enlaces dentro del menú móvil */
+    .menu a {
+        font-size: 1.5rem;
+
+        padding: 12px 0;
+        margin: 0;
+
+        color: white;
+    }
+
+
+    /* Abrir el menú al agregar la clase open */
+    .menu.open {
+        left: 0;
+    }
+
+    section{
+        padding: 7px 5%;
+    }
+
+    header.sticky{
+        padding: 7px 5%;
+    }
+
+    .aviso{
+        grid-template-columns: 1fr;
+        gap: 3 rem;
+    }
+
+    /* Ajustar el tamaño de la portada */
+    .hero {
+        min-height: 100vh;
+        height: auto;
+
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+
+
+    /* Ajustar el texto principal */
+    .hero-text h1 {
+        font-size: 3.5rem;
+    }
+
+
+    .hero-text h5 {
+        font-size: 15px;
+        letter-spacing: 3px;
+    }
+
+
+    .hero-text p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+
+    /* Reducir el espacio de las secciones */
+    section {
+        padding: 60px 7%;
+    }
+
+
+    /* Ajustar las columnas */
+    .col-content {
+        gap: 2rem;
+    }
+
+
+    /* Ajustar la sección de aviso */
+    .aviso {
+        gap: 2rem;
+    }
+
+
+    /* Ajustar los títulos del aviso */
+    .aviso-text h2 {
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+    }
+
+
+    .aviso-text h5 {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+
+    .aviso-text p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+}
+
+
+/* ===================================== */
+/* AJUSTES PARA CELULARES PEQUEÑOS */
+/* ===================================== */
+
+@media (max-width: 600px) {
+
+    /* Reducir los espacios laterales */
+    section {
+        padding: 50px 6%;
+    }
+
+
+    /* Ajustar el logo */
+    .logo {
+        font-size: 22px;
+    }
+
+
+    /* Mantener visibles las redes y el icono */
+    .menu2 {
+        gap: 10px;
+    }
+
+
+    .menu2 a {
+        font-size: 22px;
+    }
+
+
+    #menu-icon {
+        font-size: 30px;
+    }
+
+
+    /* Ajustar el título principal */
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+
+    .hero-text h5 {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+
+    /* Mostrar las imágenes en una sola columna */
+    .col-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+
+    /* Ajustar el tamaño de las imágenes */
+    .row-img {
+        width: 200px;
+        height: 180px;
+    }
+
+
+    /* Mostrar la imagen y el texto del aviso en columna */
+    .aviso {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+
+    /* Ajustar el texto del aviso */
+    .aviso-text h2 {
+        font-size: 1.5rem;
+    }
+
+
+    .aviso-text h5 {
+        font-size: 14px;
+    }
+
+
+    .aviso-text p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ===================================== */
+/* CARRUSEL DE CATEGORÍAS DE MUSAS */
+/* ===================================== */
+
+.categorias {
+    padding: 50px 5%;
+    text-align: center;
+    background-color: #fff7fa;
+    border: 1px solid #d8c5cf;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+.categorias h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #892949;
+    text-align: center;
+}
+
+.categorias-intro {
+    margin-bottom: 30px;
+    color: #555;
+    text-align: center;
+}
+
+/* Tamaño del carrusel */
+.categorias .swiper {
+    width: 100%;
+    max-width: 900px;
+    height: 260px;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+/* Acomodar la imagen y el texto horizontalmente */
+.categorias .swiper-slide {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #e7c7d2;
+    border-radius: 15px;
+    background: white;
+}
+
+/* Contenedor de la imagen */
+.categoria-img {
+    width: 300px;
+    height: 250px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Imagen de cada categoría */
+.categoria-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Contenedor del texto */
+.categoria-content {
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap:10px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Título de la tarjeta */
+.categoria-content h3 {
+    color: #892949;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+/* Descripción de la tarjeta */
+.categoria-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Color de las flechas */
+.categorias .swiper-button-next,
+.categorias .swiper-button-prev {
+    color: #892949;
+}
+
+/* Color del punto activo */
+.categorias .swiper-pagination-bullet-active {
+    background: #892949;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 600px) {
+
+    .categorias {
+        padding: 50px 6%;
+    }
+
+    .categorias .swiper {
+        width: 100;
+        height: 300px;
+        overflow: hidden;
+    }
+
+    .categorias .swiper-slide {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .categoria-img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .categoria-content h3 {
+        font-size: 19px;
+    }
+
+    .categoria-content p {
+        font-size: 14px;
+    }
+}
+

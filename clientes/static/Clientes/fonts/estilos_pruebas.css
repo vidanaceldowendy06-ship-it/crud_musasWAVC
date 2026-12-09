@@ -1,0 +1,58 @@
+body {
+    background: black;
+    color:#fff
+}
+
+img {
+    width: 500px;
+    height: 100%;
+}
+
+section {
+    padding: 70px 15% 60px;
+}
+
+.blur {
+filter:blur(10px);
+}
+
+.brillo {
+    filter: brightness(250%);
+}
+
+.contraste {
+    filter: contrast(300%);
+}
+
+.dos {
+    filter: blur(10px) contrast(300%);
+}
+
+.gris{
+    filter: grayscale(100%);
+}
+
+.huerot {
+filter: hue-rotate(180deg);
+}
+
+.invertir {
+    filter: invert(100%);
+}
+
+.opacidad {
+    filter: opacity(50%);
+}
+
+.sepia {
+    filter: sepia(100%);
+}
+
+.sepia:hover {
+    filter: sepia(0%);
+}
+
+.filtro-texto {
+    font-size: 50px;
+    filter: drop-shadow(-5px 5px 5px #fff);
+}
