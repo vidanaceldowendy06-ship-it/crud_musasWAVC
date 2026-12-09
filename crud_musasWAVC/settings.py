@@ -122,7 +122,7 @@ USE_TZ = True
 
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [
-    os.path.join(BASE_DIR, 'clientes', 'static', 'clientes'),
+    os.path.join(BASE_DIR, 'clientes', 'static'),
 ]
 
 if not DEBUG:
