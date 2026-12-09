@@ -48,7 +48,7 @@ function cambiarImagen() {
     indiceImagen = (indiceImagen + 1) % imagenes.length;
 
 }
-
+cambiarImagen();
 
 // Cambio automático de las imágenes
 if (heroSection && imagenes.length > 0) {

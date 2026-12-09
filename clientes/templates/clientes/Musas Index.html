@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>MUSAS: Revista Editorial de Belleza, Moda y Estilo</title>
-    {% load static%}
+    {% load static %}
     <!-- Archivo de estilos -->
-    <link rel="stylesheet" href="% static 'cliente/estilos.css' %">
+    <link rel="stylesheet" href="{% static 'cliente/estilos.css' %}">
 
     <!-- Biblioteca de iconos Boxicons -->
-    <link rel="stylesheet" href="% static 'clientes/boxicons.min.css' %">
+    <link rel="stylesheet" href="{% static 'clientes/boxicons.min.css' %}">
 
     <!-- Librería AOS: estilos para las animaciones -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -166,7 +166,7 @@
             <div class="swiper-slide">
 
                 <div class="categoria-img">
-                    <img src="{ % static 'clientes/img/Belleza.jpg' % }" alt="Belleza">
+                    <img src="{% static 'clientes/img/Belleza.jpg' %}" alt="Belleza">
                 </div>
 
                 <div class="categoria-content">
@@ -200,7 +200,7 @@
             <div class="swiper-slide">
 
                 <div class="categoria-img">
-                    <img src="{%static 'clientes/img/Leer.jpg' %}" alt="Lecturas de MUSAS">
+                    <img src="{% static 'clientes/img/Leer.jpg' %}" alt="Lecturas de MUSAS">
                 </div>
 
                 <div class="categoria-content">
@@ -245,7 +245,7 @@
     </script>
 
     <!-- Archivo JavaScript del proyecto MUSAS -->
-    <script src="js/script.js"></script>
+    <script src="{% static 'clientes/js/script.js' %}"></script>
 
 </body>
 
