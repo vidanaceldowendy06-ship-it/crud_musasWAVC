@@ -91,7 +91,7 @@
 
                 <div class="row-img">
 
-                    <img src="{% static 'Clientes/img/Tendencia.jpg' %}"
+                    <img src="{% static 'clientes/img/Tendencia.jpg' %}"
                         alt="Tendencias del Mes">
 
                 </div>
@@ -105,7 +105,7 @@
 
                 <div class="row-img">
 
-                    <img src="{% static 'Clientes/img/Leer.jpg' %}"
+                    <img src="{% static 'clientes/img/Leer.jpg' %}"
                         alt="Lo más leído">
 
                 </div>
@@ -124,7 +124,7 @@
 
         <div class="aviso-img" data-aos="fade-right">
 
-            <img src="{% static 'Clientes/img/LeeREVIST.jpg' %}"
+            <img src="{% static 'clientes/img/LeeREVIST.jpg' %}"
                 alt="Lectoras">
 
         </div>
@@ -166,7 +166,7 @@
             <div class="swiper-slide">
 
                 <div class="categoria-img">
-                    <img src="{% static 'Clientes/img/Belleza.jpg' %}" alt="Belleza">
+                    <img src="{% static 'clientes/img/Belleza.jpg' %}" alt="Belleza">
                 </div>
 
                 <div class="categoria-content">
@@ -183,7 +183,7 @@
             <div class="swiper-slide">
 
                 <div class="categoria-img">
-                    <img src="{% static 'Clientes/img/Tendencia.jpg' %}" alt="Tendencias de moda">
+                    <img src="{% static 'clientes/img/Tendencia.jpg' %}" alt="Tendencias de moda">
                 </div>
 
                 <div class="categoria-content">
@@ -200,7 +200,7 @@
             <div class="swiper-slide">
 
                 <div class="categoria-img">
-                    <img src="{% static 'Clientes/img/Leer.jpg' %}" alt="Lecturas de MUSAS">
+                    <img src="{% static 'clientes/img/Leer.jpg' %}" alt="Lecturas de MUSAS">
                 </div>
 
                 <div class="categoria-content">
@@ -226,17 +226,25 @@
 
 </section>
 ```
+
     <!-- Librería Typed.js -->
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Librería Swiper -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Ruta base de los archivos estáticos de MUSAS -->
+    <script>
+        const STATIC_URL = "{% static 'clientes/' %}";
     </script>
-        const STATIC_URL = "{% static 'Clientes/' %}";
-    </script>
-    <script src="{% static 'Clientes/js/script.js' %}"></script>
-    <!-- Librería AOS: código JavaScript -->
+
+    <!-- Archivo JavaScript principal -->
+    <script src="{% static 'clientes/js/script.js' %}"></script>
+
+    <!-- Librería AOS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-    <!-- Inicialización de las animaciones AOS -->
+    <!-- Inicialización de animaciones -->
     <script>
         AOS.init({
             duration: 1000,
@@ -244,9 +252,6 @@
         });
     </script>
 
-    <!-- Archivo JavaScript del proyecto MUSAS -->
-    <script src="{% static 'Clientes/js/script.js' %}"></script>
-
 </body>
-
 </html>
+ 
