@@ -8,10 +8,10 @@
     <title>MUSAS: Revista Editorial de Belleza, Moda y Estilo</title>
     {% load static %}
    <!-- Archivo de estilos -->
-    <link rel="stylesheet" href="{% static 'estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'clientes/estilos.css' %}">
 
     <!-- Biblioteca de iconos Boxicons -->
-    <link rel="stylesheet" href="{% static 'boxicons.min.css' %}">
+    <link rel="stylesheet" href="{% static 'clientes/boxicons.min.css' %}">
 
     <!-- Librería AOS: estilos para las animaciones -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -91,7 +91,7 @@
 
                 <div class="row-img">
 
-                    <img src="{% static 'img/Tendencia.jpg' %}" alt="Tendencias del Mes">
+                    <img src="{% static 'clientes/img/Tendencia.jpg' %}" alt="Tendencias del Mes">
 
                 </div>
 
@@ -104,7 +104,7 @@
 
                 <div class="row-img">
 
-                    <img src="{% static 'img/Leer.jpg' %}" alt="Lo más leído">
+                    <img src="{% static 'clientes/img/Leer.jpg' %}" alt="Lo más leído">
 
                 </div>
 
@@ -122,7 +122,7 @@
 
         <div class="aviso-img" data-aos="fade-right">
 
-            <img src="{% static 'img/LeeREVIST.jpg' %}" alt="Lectoras">
+            <img src="{% static 'clientes/img/LeeREVIST.jpg' %}" alt="Lectoras">
 
         </div>
 
@@ -163,7 +163,7 @@
             <div class="swiper-slide">
 
                 <div class="categoria-img">
-                    <img src="{% static 'img/Belleza.jpg' %}" alt="Belleza">
+                    <img src="{% static 'clientes/img/Belleza.jpg' %}" alt="Belleza">
                 </div>
 
                 <div class="categoria-content">
@@ -232,11 +232,11 @@
 
     <!-- Ruta base de los archivos estáticos de MUSAS -->
     <script>
-        const STATIC_URL = "{% static '' %}";
+        const STATIC_URL = "{% static 'clientes/' %}";
     </script>
 
     <!-- Archivo JavaScript principal -->
-    <script src="{% static 'js/script.js' %}"></script>
+    <script src="{% static 'clientes/js/script.js' %}"></script>
 
     <!-- Librería AOS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -251,4 +251,3 @@
 
 </body>
 </html>
- 
