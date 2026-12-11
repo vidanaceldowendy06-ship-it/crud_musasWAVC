@@ -7,7 +7,7 @@
 
     <title>MUSAS: Revista Editorial de Belleza, Moda y Estilo</title>
     {% load static %}
-   <!-- Archivo de estilos -->
+    <!-- Archivo de estilos -->
     <link rel="stylesheet" href="{% static 'clientes/estilos.css' %}">
 
     <!-- Biblioteca de iconos Boxicons -->
@@ -26,18 +26,18 @@
     <!-- Encabezado y menú de navegación -->
     <header>
 
-        <a href="#" class="logo">MUSAS</a>
+        <a href="{% url 'index' %}" class="logo">MUSAS</a>
 
         <!-- Opciones del menú -->
         <div class="menu">
 
-            <a href="#">Inicio</a>
+            <a href="{% url 'index' %}#inicio">Inicio</a>
 
-            <a href="#">Moda</a>
+            <a href="{% url 'index' %}#moda">Moda</a>
 
-            <a href="#">Belleza</a>
+            <a href="{% url 'index' %}#belleza">Belleza</a>
 
-            <a href="#" class="contacto">Contacto</a>
+            <a href="mailto:contacto@musas.com" class="contacto">Contacto</a>
 
         </div>
 
@@ -61,7 +61,7 @@
 
 
     <!-- Portada principal -->
-    <section class="hero">
+    <section class="hero" id="inicio">
 
         <div class="hero-text">
 
@@ -74,7 +74,7 @@
                 Inspírate, descubre tu estilo y déjate sorprender
             </p>
 
-            <a href="#" class="btn" data-aos="zoom-in" data-aos-delay="400">
+            <a href="#revista" class="btn" data-aos="zoom-in" data-aos-delay="400">
                 Explora la revista
             </a>
 
@@ -83,7 +83,7 @@
     </section>
 
     <!-- Sección de contenido -->
-    <section class="Columnas">
+    <section class="Columnas" id="moda">
 
         <div class="col-content">
 
@@ -118,7 +118,7 @@
 
 
     <!-- Sección de aviso y revista -->
-    <section class="aviso">
+    <section class="aviso" id="revista">
 
         <div class="aviso-img" data-aos="fade-right">
 
@@ -138,14 +138,14 @@
                 Todo en un solo lugar.
             </p>
 
-            <a href="#" class="btn">Ver Revista Ahora</a>
+            <a href="#belleza" class="btn">Ver Revista Ahora</a>
 
         </div>
 
     </section>
 
 <!-- Sección de categorías destacadas de MUSAS -->
-<section class="categorias">
+<section class="categorias" id="belleza">
 
     <h2 data-aos="fade-up">Descubre MUSAS</h2>
 
@@ -222,7 +222,6 @@
     </div>
 
 </section>
-```
 
     <!-- Librería Typed.js -->
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
