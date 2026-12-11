@@ -37,7 +37,7 @@
 
             <a href="{% url 'index' %}#belleza">Belleza</a>
 
-            <a href="mailto:contacto@musas.com" class="contacto">Contacto</a>
+            <a href="{% url 'index' %}#contacto" class="contacto">Contacto</a>
 
         </div>
 
@@ -221,6 +221,37 @@
 
     </div>
 
+</section>
+
+<section class="contacto-section" id="contacto">
+    <div class="contacto-info">
+        <h5>Contacto</h5>
+        <h2>¿Hablamos?</h2>
+        <p>¿Tienes dudas o sugerencias sobre moda y belleza? Déjanos un mensaje.</p>
+    </div>
+
+    <form id="formContacto" class="form-contacto" novalidate>
+        <div class="form-grupo">
+            <label for="contacto-nombre">Nombre</label>
+            <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu nombre completo"
+                autocomplete="name" required aria-describedby="error-nombre">
+            <span class="error-msg" id="error-nombre"></span>
+        </div>
+        <div class="form-grupo">
+            <label for="contacto-correo">Correo electrónico</label>
+            <input type="email" id="contacto-correo" name="correo" placeholder="tucorreo@ejemplo.com"
+                autocomplete="email" required aria-describedby="error-correo">
+            <span class="error-msg" id="error-correo"></span>
+        </div>
+        <div class="form-grupo">
+            <label for="contacto-mensaje">Mensaje</label>
+            <textarea id="contacto-mensaje" name="mensaje" rows="5"
+                placeholder="Escribe tu mensaje aquí..." required aria-describedby="error-mensaje"></textarea>
+            <span class="error-msg" id="error-mensaje"></span>
+        </div>
+        <button type="submit" class="btn btn-enviar">Enviar</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+    </form>
 </section>
 
     <!-- Librería Typed.js -->

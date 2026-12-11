@@ -146,3 +146,66 @@ const swiper = new Swiper('.swiper', {
     el: '.swiper-scrollbar',
     },
 });
+
+const formContacto = document.querySelector('#formContacto');
+
+if (formContacto) {
+    const camposContacto = [
+        {
+            input: formContacto.elements.namedItem('nombre'),
+            error: document.querySelector('#error-nombre'),
+            mensajeRequerido: 'Escribe tu nombre.'
+        },
+        {
+            input: formContacto.elements.namedItem('correo'),
+            error: document.querySelector('#error-correo'),
+            mensajeRequerido: 'Escribe tu correo electrónico.'
+        },
+        {
+            input: formContacto.elements.namedItem('mensaje'),
+            error: document.querySelector('#error-mensaje'),
+            mensajeRequerido: 'Escribe tu mensaje.'
+        }
+    ];
+    const estadoFormulario = document.querySelector('#form-status');
+
+    camposContacto.forEach(function (campo) {
+        campo.input.addEventListener('input', function () {
+            campo.error.textContent = '';
+            campo.input.removeAttribute('aria-invalid');
+            estadoFormulario.textContent = '';
+        });
+    });
+
+    formContacto.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        let primerCampoInvalido = null;
+
+        camposContacto.forEach(function (campo) {
+            const valor = campo.input.value.trim();
+            let mensajeError = '';
+
+            if (!valor) {
+                mensajeError = campo.mensajeRequerido;
+            } else if (campo.input.type === 'email' && campo.input.validity.typeMismatch) {
+                mensajeError = 'Ingresa un correo electrónico válido.';
+            }
+
+            campo.error.textContent = mensajeError;
+            campo.input.setAttribute('aria-invalid', mensajeError ? 'true' : 'false');
+
+            if (mensajeError && !primerCampoInvalido) {
+                primerCampoInvalido = campo.input;
+            }
+        });
+
+        if (primerCampoInvalido) {
+            estadoFormulario.textContent = 'Revisa los campos marcados e inténtalo de nuevo.';
+            primerCampoInvalido.focus();
+            return;
+        }
+
+        estadoFormulario.textContent = 'Los datos son válidos, pero el formulario todavía no envía ni guarda mensajes.';
+    });
+}
